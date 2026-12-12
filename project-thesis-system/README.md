@@ -31,6 +31,24 @@ project-thesis-system/
 
 ## Quick start
 
+### Docker Compose
+
+**Prerequisites:** Docker Desktop with the Docker Compose plugin.
+
+From the folder containing `docker-compose.yml`, start the frontend, API, and MongoDB:
+
+```bash
+docker compose up --build -d
+```
+
+Open `http://localhost:5173`; the API health endpoint is `http://localhost:5000/`.
+To create the demo users and sample project, run `docker compose exec backend npm run seed`.
+Stop the containers with `docker compose down`. MongoDB data and uploaded files are
+kept in Docker volumes. The JWT values in the Compose file are for local development
+only; replace them with strong secrets before any production deployment.
+
+### Run directly with Node.js
+
 **Prerequisites:** Node.js 18+, MongoDB 6+ running locally (or an Atlas connection string).
 
 ```bash
