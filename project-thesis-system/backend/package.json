@@ -5,7 +5,7 @@
   "description": "REST API for the Project & Thesis Submission System",
   "main": "server.js",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "scripts": {
     "start": "node server.js",
