@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }],
+  "functions": {
+    "api/index.js": { "maxDuration": 30, "includeFiles": "node_modules/pdfkit/js/data/**" }
+  },
+  "crons": [{ "path": "/api/cron/deadline-reminders", "schedule": "30 2 * * *" }]
+}
